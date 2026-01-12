@@ -1,0 +1,79 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.settings/
+.project
+.classpath
+bin/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+
+# Gradle wrapper properties
+!gradle/wrapper/
+
+# Kotlin
+*.kotlin_module
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+desktop.ini
+
+# Linux
+*~
+
+# Temp files
+*.tmp
+*.temp
+
+# System files
+*.swp
+*.swo
+
+# Test coverage
+.coverage
+.coverage.*
+coverage.xml
+*.gcda
+*.gcno
+*.gcov
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
